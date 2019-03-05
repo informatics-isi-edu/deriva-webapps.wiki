@@ -5,7 +5,7 @@ The Tree-view displays hierarchy of Anatomy terms. In order to expand a particul
    - Open a tree node (click +)
    - verify node has expected children
    - if dynamic tree
-     - expand nodes until images/annotations appear (use specimen [N-GXNY](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY) because the bladder term has an associated image
+     - expand nodes until images/annotations appear (use specimen [N-GXNY](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY) because the metanephros term has an associated image
      - make sure image "popup modal" works properly (prevents navigation when icon clicked and modal opens)
      - verify annotations show up (strength, density, pattern, densityChange)
      - verify tooltips work properly too (note, densityNote)
