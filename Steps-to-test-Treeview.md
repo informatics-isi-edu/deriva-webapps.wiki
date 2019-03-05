@@ -1,7 +1,7 @@
 The following links can be used to test the 3 modes of treeview: 
  - [static](https://dev.rebuildingakidney.org/deriva-webapps/treeview)
  - [dynamic w stage](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY)
- - [dynamic w/o stage](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY)
+ - [dynamic w/o stage](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY) should use `All Stages`
 
 Following are the steps to test the Tree-view application (both static and dynamic):
 
