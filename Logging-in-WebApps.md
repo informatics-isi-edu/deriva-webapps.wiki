@@ -6,7 +6,6 @@ The following are the default attributes that you can find on all the requests:
 - `cid`: The app name (record, recordset, recordedit).
 - `wid`: The window id (randomly generated).
 - `pid`: The page id (randomly generated).
-- `schema_table`: The `schema:table` combination.
 - `action`: A pre-defined string that implies what the request was for. Refer the action list below for more information.
 
 ## Action List
