@@ -13,7 +13,7 @@ The following are the default attributes that you can find on all the requests:
 
 | #  | App        | Description                                 | Action                                  | Extra            | Notes                   |
 |----|------------|---------------------------------------------|-----------------------------------------|------------------|-------------------------|
-| 1  | Treeview   | Fetching the filter data                    | treeview/stage                          |                  |                         |
+| 1  | Treeview   | Fetching the filter data                    | treeview/filter                         |                  |                         |
 | 2  | Treeview   | Fetching the tree nodes                     | treeview/tree                           |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | treeview/isolated                       |                  |                         |
 | 4  | Treeview   | Fetching the annotated information          | treeview/annotations                    |                  |                         |
