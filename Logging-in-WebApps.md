@@ -7,7 +7,7 @@ The following are the default attributes that you can find on all the requests:
 - `wid`: The window id (randomly generated).
 - `pid`: The page id (randomly generated).
 - `schema_table`: The `schema:table` combination.
-- `action`: A pre-defined string that implies what the request was for. Refer to [the action list](#action-list) for more information.
+- `action`: A pre-defined string that implies what the request was for. Refer to [the action list](https://github.com/informatics-isi-edu/chaise/wiki/Logging#action-list) for more information.
 
 | #  | App        | Description                                 | Action                                  | Extra            | Notes                   |
 |----|------------|---------------------------------------------|-----------------------------------------|------------------|-------------------------|
