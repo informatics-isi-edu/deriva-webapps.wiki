@@ -16,4 +16,4 @@ The following are the default attributes that you can find on all the requests:
 | 1  | Treeview   | Fetching the filter data                    | treeview/filter                         |                  |                         |
 | 2  | Treeview   | Fetching the tree nodes                     | treeview/tree                           |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | treeview/isolated                       |                  |                         |
-| 4  | Treeview   | Fetching the annotated information          | treeview/annotations                    |                  |                         |
+| 4  | Treeview   | Fetching the annotated data for specimen    | treeview/annotation                     |                  |                         |
