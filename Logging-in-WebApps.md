@@ -22,7 +22,7 @@ Following are the optional attributes that you might find on requests:
 | 1  | Treeview   | Fetching the filter data                    | filter                                  |                  |                         |
 | 2  | Treeview   | Fetching the tree nodes                     | tree                                    |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | isolated                                |                  |                         |
-| 4  | Treeview   | Fetching the annotated data for specimen    |          annotation                     |                  |                         |
+| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |                         |
 |    |            |                                             |                                         |                  |                         |
 | 5  | Heatmap    | Main Array_Data read on load                | main                                    | source           |                         |
 |    |            |                                             |                                         |                  |                         |
