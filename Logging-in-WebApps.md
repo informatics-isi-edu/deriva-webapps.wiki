@@ -24,7 +24,7 @@ Following are the optional attributes that you might find on requests:
 | 3  | Treeview   | Fetching the isolated nodes                 | treeview/isolated                       |                  |                         |
 | 4  | Treeview   | Fetching the annotated data for specimen    | treeview/annotation                     |                  |                         |
 |    |            |                                             |                                         |                  |                         |
-| 1  | Heatmap    | Main Array_Data read on load                | main                                    | source                 |                         |
+| 5  | Heatmap    | Main Array_Data read on load                | main                                    | source                 |                         |
 |    |            |                                             |                                         |                  |                         |
-| 1  | Boolean Search| Load facet options for different sources | facet                                   | source, entity                 |                         |
+| 6  | Boolean Search| Load facet options for different sources | facet                                   | source, entity                 |                         |
 |    |            |                                             |                                         |                  |                         |
