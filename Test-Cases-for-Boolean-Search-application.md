@@ -1,5 +1,6 @@
 Click [here](https://dev.rebuildingakidney.org/deriva-webapps/boolean-search/index.html) to go to the boolean-search page.
 Test cases:
+
 **1. Querying using the Treeview:**
   * Click on a node in the Treeview. This should populate the Anatomical source in the active row on the right and also the text in the input box on the top.
   * Select the Strength, Developmental Stages, Pattern and Pattern Location from the respective drop downs.
