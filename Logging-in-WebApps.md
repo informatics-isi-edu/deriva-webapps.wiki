@@ -1,13 +1,19 @@
 This page borrows information from the corresponding wiki page in the chaise repo. Click [here](https://github.com/informatics-isi-edu/chaise/wiki/Logging) for more details.
 
 ## Attributes
-The following are the default attributes that you can find on all the requests:
+Following are the default attributes that you can find on all the requests:
 
 - `cid`: The app name (record, recordset, recordedit).
 - `wid`: The window id (randomly generated).
 - `pid`: The page id (randomly generated).
 - `schema_table`: The `schema:table` combination.
 - `action`: A pre-defined string that implies what the request was for. Refer the action list below for more information.
+
+Following are the optional attributes that you might find on requests:
+
+- `referrer`: This attribute is present in facet requests to denote the requesting app and is of the form { "app": "app_name" }
+- `source`: The source path of the facet. This attribute is only present in the requests that belong to a facet.
+- `entity`: Set to true if the source attribute is RID.
 
 ## Action List
 
@@ -17,3 +23,8 @@ The following are the default attributes that you can find on all the requests:
 | 2  | Treeview   | Fetching the tree nodes                     | treeview/tree                           |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | treeview/isolated                       |                  |                         |
 | 4  | Treeview   | Fetching the annotated data for specimen    | treeview/annotation                     |                  |                         |
+|    |            |                                             |                                         |                  |                         |
+| 1  | Heatmap    | Main Array_Data read on load                | main                                    | source                 |                         |
+|    |            |                                             |                                         |                  |                         |
+| 1  | Boolean Search| Load facet options for different sources | facet                                   | source, entity                 |                         |
+|    |            |                                             |                                         |                  |                         |
