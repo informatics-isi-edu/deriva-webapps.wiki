@@ -1,4 +1,5 @@
 We want the deriva webapps to use all the existing error handlings that we have in ermrestjs and chaise. This includes the retry logic and the logging. What this gives us is better error handling that is more understandable within the webapps. ErmrestJS handles mapping http errors to more readable errors with messages that help to point out what the problem could be. This guide will NOT include the UX modules that are available in `chaise` for showing errors as popups, this is purely the functionality from `ermrestJS`.
+
 This was initially explained in more detail in [this issue](https://github.com/informatics-isi-edu/deriva-webapps/issues/30).
 
 ```js
