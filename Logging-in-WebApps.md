@@ -7,22 +7,24 @@ Following are the default attributes that you can find on all the requests:
 - `wid`: The window id (randomly generated).
 - `pid`: The page id (randomly generated).
 - `schema_table`: The `schema:table` combination.
+- `column`: The `column` for scalar facet
 - `action`: A pre-defined string that implies what the request was for. Refer the action list below for more information.
 
 Following are the optional attributes that you might find on requests:
 
 - `referrer`: This attribute is present in facet requests to denote the requesting app and is of the form { "app": "app_name" }
 - `source`: The source path of the facet. This attribute is only present in the requests that belong to a facet.
-- `entity`: Set to true if the source attribute is RID.
+- `params` : {}
 
 ## Action List
 
 | #  | App        | Description                                 | Action                                  | Extra            | Notes                   |
 |----|------------|---------------------------------------------|-----------------------------------------|------------------|-------------------------|
-| 1  | Treeview   | Fetching the filter data                    | facet                                   |                  |                         | 
-| 2  | Treeview   | Fetching the parent-child info to build tree| main                                    |                  |                         |
-| 3  | Treeview   | Fetching the isolated nodes                 | isolated                                |                  |                         |
-| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |   the table should be specimen_expression with facet specimen_RID. The syntax can follow recordset                      | 
+| 1  | Treeview   | Fetching the filter data                    | facet                                   |                  |  table:Stage, table:Species                       |
+| 2  | Treeview   | Select the actual stage associated with specifimen| facet/selected                    |                  |  params={"Specimen_RID": "XXX"}                       |
+| 2  | Treeview   | Fetching the parent-child info to build tree| main                                    |                  |  table:Part_Of                       |
+| 3  | Treeview   | Fetching the isolated nodes                 | isolated                                |                  |  table:Anatomy                       |
+| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |   table:Specimen_Expression. params={"Specimen_RID": "XXX"}                      | 
 |    |            |                                             |                                         |                  |                         |
 | 5  | Heatmap    | Schema read                                 | model/read                                    | source           |                         |
 | 6  | Heatmap    | Main Array_Data read on load                | main                                    |            |                         |
