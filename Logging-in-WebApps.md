@@ -12,7 +12,7 @@ Following are the default attributes that you can find on all the requests:
 
 Following are the optional attributes that you might find on requests:
 
-- `referrer`: This attribute is present in facet requests to denote the requesting app and is of the form { "app": "app_name" }
+- `referrer`: It's an object that has the requesting schema_table as its attribute. This attribute is available on requests that need to capture their parent entity (for example related entities will have the main entity as referrer)
 - `source`: The source path of the facet. This attribute is only present in the requests that belong to a facet.
 - `params` : {}
 
