@@ -22,11 +22,11 @@ Following are the optional attributes that you might find on requests:
 | 1  | Treeview   | Fetching the filter data                    | facet                                   |                  |                         | 
 | 2  | Treeview   | Fetching the parent-child info to build tree| main                                    |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | isolated                                |                  |                         |
-| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |                         | the table should be specimen_expression with facet specimen_RID. The syntax can follow recordset
+| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |   the table should be specimen_expression with facet specimen_RID. The syntax can follow recordset                      | 
 |    |            |                                             |                                         |                  |                         |
 | 5  | Heatmap    | Schema read                                 | model/read                                    | source           |                         |
-| 6  | Heatmap    | Main Array_Data read on load                | main                                    | source           |                         |
-| 7  | Heatmap    | Subsequent reads                | page                                    | source           |                         |
+| 6  | Heatmap    | Main Array_Data read on load                | main                                    |            |                         |
+| 7  | Heatmap    | Subsequent reads to get all array data                | page                                    |            |                         |
 |    |            |                                             |                                         |                  |                         |
-| 8  | Boolean Search| Load facet options for different sources | facet                                   | referrer, source, entity |                 |
+| 8  | Boolean Search| Load facet options for different sources | facet                                   | referrer source | Follow recordset facet                 |
 |    |            |                                             |                                         |                  |                         |
