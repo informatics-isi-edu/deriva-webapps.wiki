@@ -19,10 +19,10 @@ Following are the optional attributes that you might find on requests:
 
 | #  | App        | Description                                 | Action                                  | Extra            | Notes                   |
 |----|------------|---------------------------------------------|-----------------------------------------|------------------|-------------------------|
-| 1  | Treeview   | Fetching the filter data                    | facet                                   |                  |                         |
+| 1  | Treeview   | Fetching the filter data                    | facet                                   |                  |                         | 
 | 2  | Treeview   | Fetching the parent-child info to build tree| main                                    |                  |                         |
 | 3  | Treeview   | Fetching the isolated nodes                 | isolated                                |                  |                         |
-| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |                         |
+| 4  | Treeview   | Fetching the annotated data for specimen    | annotation                              |                  |                         | the table should be specimen_expression with facet specimen_RID. The syntax can follow recordset
 |    |            |                                             |                                         |                  |                         |
 | 5  | Heatmap    | Schema read                                 | model/read                                    | source           |                         |
 | 6  | Heatmap    | Main Array_Data read on load                | main                                    | source           |                         |
