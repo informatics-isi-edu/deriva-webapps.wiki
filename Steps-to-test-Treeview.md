@@ -60,7 +60,7 @@ Select the Theiler Stage from the drop-down, for which you want to view Anatomy 
 
 **Note**: After the Theiler Stage drop down value is changed and the new tree is painted, if the search field has a value present, the tree will be expanded with the objects that match the value. If not, all nodes are in the collapsed state.
 
-*** Error Cases to Test
+### Error Cases to Test
 The following cases should not load any tree data.
  - [Specimen is not a mouse](https://dev.rebuildingakidney.org/~jchudy/deriva-webapps/treeview/?Specimen_RID=Q-2964)
    - verify the proper error is displayed
