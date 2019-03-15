@@ -18,22 +18,22 @@ Following are the optional attributes that you might find on requests:
 
 ## Action List
 ### Treeview
-| Description                                 | Action                                  | Extra            | Notes                   |
+| Description                                 | Action                                  | Optional         | Notes                   |
 |---------------------------------------------|-----------------------------------------|------------------|-------------------------|
-| Fetching the filter data                    | facet                                   |                  |  table:Stage, table:Species                       |
-| Select the actual stage associated with specimen| facet/selected                    |                  |  params={"Specimen_RID": "XXX"}                       |
+| Fetching the filter data                    | facet                                   |                  |  table:Stage, table:Species          |
+| Select the actual stage associated with specimen| facet/selected                      |                  |  params={"Specimen_RID": "XXX"}      |
 | Fetching the parent-child info to build tree| main                                    |                  |  table:Part_Of                       |
 | Fetching the isolated nodes                 | isolated                                |                  |  table:Anatomy                       |
 | Fetching the annotated data for specimen    | annotation                              |                  |  table:Specimen_Expression. params={"Specimen_RID": "XXX"}                      | 
 
 ### Heatmap
-| Description                                 | Action                                  | Extra            | Notes                   |
+| Description                                 | Action                                  | Optional         | Notes                   |
 |---------------------------------------------|-----------------------------------------|------------------|-------------------------|
 | Schema read                                 | model/read                              | source           |                         |
 | Main Array_Data read on load                | main                                    |                  |                         |
 | Subsequent reads to get all array data      | page                                    |                  |                         |
 
 ### Boolean Search
-| Description                                 | Action                                  | Extra            | Notes                   |
+| Description                                 | Action                                  | Optional         | Notes                   |
 |---------------------------------------------|-----------------------------------------|------------------|-------------------------|
 | Load facet options for different sources    | facet                                   | referrer source  | Follow recordset facet  |
