@@ -1,0 +1,1 @@
+Please follow [this link](https://github.com/informatics-isi-edu/deriva-webapps/blob/master/test/e2e/README.md) to access it.
