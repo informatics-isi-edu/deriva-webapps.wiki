@@ -37,4 +37,4 @@ ERMrest.onload().then(function () {
 }); // end onload
 ```
 
-Note: For generic UI errors, chaise `errors.js` and its dependencies are all included. For custom errors, `CustomError` class of chaise is used. Refer this 
+Note: For generic UI errors, chaise `errors.js` and its dependencies are all included. For custom errors, `CustomError` class of chaise is used. 
