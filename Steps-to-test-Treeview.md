@@ -4,7 +4,42 @@ The following links can be used to test the 3 modes of treeview:
  - [dynamic w/o stage](https://dev.rebuildingakidney.org/deriva-webapps/treeview/?Specimen_RID=N-GXNY) should use `All Stages`
 
 Following are the steps to test the Tree-view application (both static and dynamic):
+## Integration Tests:
+### Static Tree
+- the title appears as `Mus musculus Anatomy Tree`
+- the first dropdown box appears with default value `TS23: 15 dpc`
+- search box has loaded
+- `Expand All` and `Collapse All` are showing
+- the tree has loaded without any errors being displayed at the top
+### Dynamic Tree
+1. **Legend panel**
+For dynamic tree, legend panel is displayed. The legend panel (left panel) only shows in the case that a specimen RID is supplied in the url. The contents of the panel are always static, so what is showing is what should be tested.
+   - Strength section appears with 6 options
+      - test the names of each option
+      - test the icons for each (the `<img src=""` attribute)
+   - Pattern section appears with 7 options
+     - test the names of each option
+     - test the icons for each (the `<img src=""` attribute)
+   - Density section appears with 3 options
+     - test the names of each option
+     - test the icons for each (the `<img src=""` attribute)
+   - Density Change section appears with 4 options
+     - test names and icons
+   - `Contains note` section header and icon show
+2. **Main tree**
+   - no title appears
+   - the first dropdown box appears disabled with default value `TS26: 18 dpc`
+   - search box has loaded
+   - `Expand All` and `Collapse All` are showing
+   - the tree has loaded without any errors
+   - the tree should auto scroll to the first annotated term of the tree (`nerve of detrusor muscle of bladder`)
+### Record Page
+Following [this link](https://dev.rebuildingakidney.org/chaise/record/#2/Gene_Expression:Specimen/RID=N-GXNY), the following should be tested:
+ - Scroll down to the `Specimen Expression` table
+ - verify the iframe has loaded without errors.
+ - make sure the content of the tree has loaded
 
+## Functional Tests:
 1. **Hierarchy**
 The Tree-view displays hierarchy of Anatomy terms. In order to expand a particular hierarchy, click on the '+' icon which is adjacent to every parent node in the tree. Similarly, if you want to collapse the hierarchy, click on the '-' icon. Within each hierarchy, the terms are alphabetically sorted.
    - Open a tree node (click +)
@@ -35,6 +70,8 @@ After performing various actions, if the user is interested only in viewing the 
    - for dynamic
      - click expand all after
      - make sure annotated nodes remain annotated
+
+**Note**: Expand All and Collapse All is not being tested on dynamic tree because of the amount of data present on the page(it currently freezes the browser).
 
 4. **Search Feature**
 If the user is interested in specific terms, the text box can be used to expand those objects by performing a sub-string match on the display names of the nodes. The matched terms are highlighted yellow and in *italics* so they are easier to locate. The first matched search term is brought into focus.
