@@ -3,7 +3,7 @@ This page borrows information from the corresponding wiki page in the chaise rep
 ## Attributes
 Following are the default attributes that you can find on all the requests:
 
-- `cid`: The app name (record, recordset, recordedit).
+- `cid`: The app name (boolean-search, heatmap, lineplot, treeview).
 - `wid`: The window id (randomly generated).
 - `pid`: The page id (randomly generated).
 - `schema_table`: The `schema:table` combination.
@@ -37,3 +37,11 @@ Following are the optional attributes that you might find on requests:
 | Description                                 | Action                                  | Optional         | Notes                   |
 |---------------------------------------------|-----------------------------------------|------------------|-------------------------|
 | Load facet options for different sources    | facet                                   | referrer source  | Follow recordset facet  |
+
+## PCID List
+
+Similar to what is detailed in [chaise](https://github.com/informatics-isi-edu/chaise/blob/master/docs/user-docs/logging.md#PCID-list), each webapp that has a navbar, will append a `PCID` query parameter to the links in the url. The format for each webapp will be `navbar/<appname>`. The following is the current list of `PCID`'s that are used:
+ - `navbar/boolean-search`
+ - `navbar/heatmap`
+ - `navbar/lineplot`
+ - `navbar/treeview`
