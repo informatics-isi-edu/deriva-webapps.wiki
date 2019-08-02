@@ -7,14 +7,14 @@ The intention is that this will be used with angular apps. For use in a javascri
 // it is necessary to wait for onload if your app relies on templating and some other ermrestJS utilities
 ERMrest.onload().then(function () {
   // getting the service object and http module:
-  var ermrsetServiceUrl = "example.com/ermrest";
+  var ermrsetServiceUrl = chaise-config.ermrestLocation || "example.com/ermrest";
 
   // the contextHeaderParams will be logged with every request that you will send
   var contextHeaderParams = {"cid": "deriva-app-name"};
   
   // with this API you can access http module and also get Catalog and all it's table, etc.
-  // service.catalogs.get("catalog-id") will return a promise that will be resolved with the catalog
-  // service.http will return the http module that you can use for sending requests
+  // server.catalogs.get("catalog-id") will return a promise that will be resolved with the catalog
+  // server.http will return the http module that you can use for sending requests
   var server = ERMrest.ermrestFactory.getServer(ermrestServiceUrl, contextHeaderParams);
 
   // log stuff
