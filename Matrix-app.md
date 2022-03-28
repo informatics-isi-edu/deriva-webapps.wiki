@@ -69,14 +69,12 @@ As you can see, the mousematrix is not making any assumptions about the model. W
 In the following, I'll summarize the effort needed to improve the mousematrix:
 
 
-
-
 ### Phase 1 (moving to deriva-webapps)
 
-Since our plan is to eventually use mousematrix in other deployments, we should first move the app to deriva-webapps. We don't necessarily need to rewrite it or change it to use AngularJS. Our initial goal is to just move it. So in summary we should,
+Since we plan to use mousematrix in other deployments, we should first move the app to deriva-webapps. We don't necessarily need to rewrite it or change it to use AngularJS. Our initial goal is to move it. So, in summary, we should,
 
 1. Create a `matrix` folder and move the `mousematrix.js` to there.
-2. Just like other deriva-webapps create a HTML page that includes the proper dependencies.
+2. Like other deriva-webapps, create an HTML page that includes the proper dependencies.
 3. Change how configuration is done to be aligned with other deriva-webapps.
 4. Include the matrix in an iframe in Facebase.
 
@@ -84,9 +82,9 @@ Since our plan is to eventually use mousematrix in other deployments, we should 
 
 ### Phase 2 (add species selector)
 
-I think facebase wants to add a selector that allows users to change from mouse to other species. This would potentially be useful for other deployments as well. The main issue with this feature is how the current configuration works. The current configuration doesn't make any assumption about the model or data. But this picker would add some assumptions. This requires more thought but we should potentially be able to do the same thing that we've done in plot app and treeview app. We could implement the selector in a way that it creates a templating language. And then allow the existing config properties to use these template variables. **Require more info**
+I think facebase wants to add a selector that allows users to change from mouse to other species. This would potentially be useful for other deployments as well. The main issue with this feature is how the current configuration works. The current configuration doesn't make any assumptions about the model or data. But this picker would add some assumptions. This requires more thought, but we should potentially be able to do the same thing that we've done in the plot app and treeview app. We could implement the selector in a way that creates a templating language. And then allow the existing config properties to use these template variables. **Require more info**
 
 
 ### Phase 3 (React migration)
 
-Just like all the other deriva webapps, we should eventually change the implementation of matrix to the newer technology. The current implementation is using jQuery. Migrating it to a proper React component shouldn't be difficult. 
+Like all the other deriva webapps, we should eventually change the implementation of the matrix to the newer technology. The current implementation is using jQuery. Migrating it to a proper React component shouldn't be difficult. 
