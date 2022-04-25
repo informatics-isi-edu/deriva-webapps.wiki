@@ -17,7 +17,7 @@ Viewer App
   - migrate to react
   - add drop-down menu and templating
 
-3D matrix
+3D Image viewer
   - migrate to react
   - add navbar component
 
