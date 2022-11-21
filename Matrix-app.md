@@ -73,7 +73,7 @@ In the following, I'll summarize the effort needed to improve the mousematrix:
 
 Since we plan to use mousematrix in other deployments, we should first move the app to deriva-webapps. Given that the app is very straightforward we should be able to rewrite it as a React component at the same time. To make this simpler, I've created the skeleton in the [`react`](https://github.com/informatics-isi-edu/deriva-webapps/tree/react) branch.
 
-After the React implementation is done, we should change facebase's mousematrix to point to the React implementation.
+After the React implementation is done, we should change replace the existing facebase's mousematrix with an iframe that shows the new matrix app.
 
 ### Phase 2 (add species selector)
 
