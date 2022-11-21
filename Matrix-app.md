@@ -69,22 +69,12 @@ As you can see, the mousematrix is not making any assumptions about the model. W
 In the following, I'll summarize the effort needed to improve the mousematrix:
 
 
-### Phase 1 (moving to deriva-webapps)
+### Phase 1 (Rewrite using React in deriva-webapps)
 
-Since we plan to use mousematrix in other deployments, we should first move the app to deriva-webapps. We don't necessarily need to rewrite it or change it to use AngularJS. Our initial goal is to move it. So, in summary, we should,
+Since we plan to use mousematrix in other deployments, we should first move the app to deriva-webapps. Given that the app is very straightforward we should be able to rewrite it as a React component at the same time. To make this simpler, I've created the skeleton in the [`react`](https://github.com/informatics-isi-edu/deriva-webapps/tree/react) branch.
 
-1. Create a `matrix` folder and move the `mousematrix.js` to there.
-2. Like other deriva-webapps, create an HTML page that includes the proper dependencies.
-3. Change how configuration is done to be aligned with other deriva-webapps.
-4. Include the matrix in an iframe in Facebase.
-
-
+After the React implementation is done, we should change facebase's mousematrix to point to the React implementation.
 
 ### Phase 2 (add species selector)
 
 I think facebase wants to add a selector that allows users to change from mouse to other species. This would potentially be useful for other deployments as well. The main issue with this feature is how the current configuration works. The current configuration doesn't make any assumptions about the model or data. But this picker would add some assumptions. This requires more thought, but we should potentially be able to do the same thing that we've done in the plot app and treeview app. We could implement the selector in a way that creates a templating language. And then allow the existing config properties to use these template variables. **Require more info**
-
-
-### Phase 3 (React migration)
-
-Like all the other deriva webapps, we should eventually change the implementation of the matrix to the newer technology. The current implementation is using jQuery. Migrating it to a proper React component shouldn't be difficult. 
